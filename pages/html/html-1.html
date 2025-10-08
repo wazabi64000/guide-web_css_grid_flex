@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>HTML 1 – Les bases du HTML</title>
+  <link rel="stylesheet" href="../../css/style.css">
+  <script src="../../js/main.js" defer></script>
+</head>
+
+<body>
+  <header>
+    <h1>HTML – Cours 1 : Les bases du HTML</h1>
+    <p>Découvrir la structure d’une page web et les balises essentielles.</p>
+  </header>
+<nav class="navbar">
+  <a href="../../index.html">Accueil</a>
+  <a href="../html/html-1.html">HTML 1</a>
+  <a href="../html/html-2.html">HTML 2</a>
+  <a href="../html/html-3.html">HTML 3</a>
+  <a href="../html/html-4.html">HTML 4</a>
+  <a href="../html/html-5.html">HTML 5</a>
+  <a href="../html/html-6.html">HTML 6</a>
+  <a href="../css/css-1.html">CSS 1</a>
+  <a href="../css/css-2.html">CSS 2</a>
+  <a href="../css/css-3.html">CSS 3</a>
+  <a href="../css/css-4.html">CSS 4</a>
+  <a href="../css/css-5.html">CSS 5</a>
+  <a href="../css/css-6.html">CSS 6</a>
+  <a href="../exercices/projet-blog.html">Exercices Blog</a>
+</nav>
+
+  <main>
+    <section class="intro">
+      <h2>Introduction</h2>
+      <p>
+        Le HTML (<em>HyperText Markup Language</em>) est le langage qui décrit la structure et le contenu des pages web.  
+        Chaque document est organisé avec des balises ouvrantes et fermantes qui structurent le texte, les images et les liens.
+      </p>
+      <p>
+        Une page HTML se compose généralement de trois sections principales :
+      </p>
+      <ul>
+        <li><strong>&lt;!doctype html&gt;</strong> : indique au navigateur qu’il s’agit d’un document HTML5.</li>
+        <li><strong>&lt;head&gt;</strong> : contient les métadonnées (titre, encodage, liens vers CSS, etc.).</li>
+        <li><strong>&lt;body&gt;</strong> : contient le contenu visible (titres, paragraphes, images, etc.).</li>
+      </ul>
+    </section>
+
+    <section class="exemple">
+      <h2>Exemple simple</h2>
+      <pre><code>&lt;!doctype html&gt;
+&lt;html lang=\"fr\"&gt;
+  &lt;head&gt;
+    &lt;meta charset=\"utf-8\"&gt;
+    &lt;title&gt;Ma première page&lt;/title&gt;
+  &lt;/head&gt;
+  &lt;body&gt;
+    &lt;h1&gt;Bienvenue sur ma première page HTML&lt;/h1&gt;
+    &lt;p&gt;Ceci est un paragraphe de texte.&lt;/p&gt;
+  &lt;/body&gt;
+&lt;/html&gt;
+</code></pre>
+
+      <div class="demo card">
+        <h1>Bienvenue sur ma première page HTML</h1>
+        <p>Ceci est un paragraphe de texte.</p>
+      </div>
+    </section>
+
+    <section class="challenge">
+      <h2>Challenge 1 – Crée ta première page</h2>
+      <p>
+        Crée un fichier nommé <code>mon-premier-site.html</code> contenant :
+      </p>
+      <ul>
+        <li>Un titre de niveau 1 (<code>&lt;h1&gt;</code>) avec ton nom ou sujet préféré.</li>
+        <li>Deux paragraphes présentant ce que tu veux partager.</li>
+      </ul>
+      <p>
+        Teste ton fichier dans un navigateur pour observer le rendu.
+      </p>
+
+      <button class="button ghost" data-corrige="corrige-html1" aria-controls="corrige-html1" aria-expanded="false">Voir le corrigé</button>
+      <div id="corrige-html1" class="corrige" aria-hidden="true">
+        <p><strong>Corrigé proposé :</strong></p>
+        <pre><code>&lt;!doctype html&gt;
+&lt;html lang=\"fr\"&gt;
+  &lt;head&gt;
+    &lt;meta charset=\"utf-8\"&gt;
+    &lt;title&gt;Mon premier site&lt;/title&gt;
+  &lt;/head&gt;
+  &lt;body&gt;
+    &lt;h1&gt;Bienvenue sur le site de Marie&lt;/h1&gt;
+    &lt;p&gt;Je découvre le HTML et j’apprends à structurer une page.&lt;/p&gt;
+    &lt;p&gt;C’est simple et amusant de créer du contenu lisible par un navigateur.&lt;/p&gt;
+  &lt;/body&gt;
+&lt;/html&gt;
+</code></pre>
+        <p class="tips"><strong>Astuces :</strong> vérifie la fermeture de chaque balise et garde une indentation claire.</p>
+      </div>
+    </section>
+
+    <nav class="next-step">
+      <p><a href="html-2.html" class="button">Cours suivant → Texte et hyperliens</a></p>
+    </nav>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Formation Web – Module HTML 1</p>
+  </footer>
+</body>
+</html>

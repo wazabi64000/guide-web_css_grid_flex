@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>HTML 2 – Texte et hyperliens</title>
+  <link rel="stylesheet" href="../../css/style.css">
+  <script src="../../js/main.js" defer></script>
+</head>
+
+<body>
+  <header>
+    <h1>HTML – Cours 2 : Texte et hyperliens</h1>
+    <p>Structurer le texte et créer des liens entre pages web.</p>
+  </header>
+<nav class="navbar">
+  <a href="../../index.html">Accueil</a>
+  <a href="../html/html-1.html">HTML 1</a>
+  <a href="../html/html-2.html">HTML 2</a>
+  <a href="../html/html-3.html">HTML 3</a>
+  <a href="../html/html-4.html">HTML 4</a>
+  <a href="../html/html-5.html">HTML 5</a>
+  <a href="../html/html-6.html">HTML 6</a>
+  <a href="../css/css-1.html">CSS 1</a>
+  <a href="../css/css-2.html">CSS 2</a>
+  <a href="../css/css-3.html">CSS 3</a>
+  <a href="../css/css-4.html">CSS 4</a>
+  <a href="../css/css-5.html">CSS 5</a>
+  <a href="../css/css-6.html">CSS 6</a>
+  <a href="../exercices/projet-blog.html">Exercices Blog</a>
+</nav>
+
+  <main>
+    <section class="intro">
+      <h2>Introduction</h2>
+      <p>
+        Le HTML propose plusieurs balises pour organiser et hiérarchiser le texte :
+        titres, paragraphes, emphases et citations.  
+        Les liens permettent de relier vos pages ou de pointer vers d’autres sites.
+      </p>
+    </section>
+
+    <section class="contenu">
+      <h2>Balises de texte</h2>
+      <ul>
+        <li><code>&lt;h1&gt; à &lt;h6&gt;</code> : titres hiérarchisés du plus important au moins important.</li>
+        <li><code>&lt;p&gt;</code> : paragraphe de texte.</li>
+        <li><code>&lt;em&gt;</code> : met en valeur un mot (emphase).</li>
+        <li><code>&lt;strong&gt;</code> : indique une importance particulière.</li>
+        <li><code>&lt;br&gt;</code> : retour à la ligne forcé.</li>
+      </ul>
+
+      <h3>Exemple simple</h3>
+      <pre><code>&lt;h1&gt;Mon Blog&lt;/h1&gt;
+&lt;p&gt;Bienvenue sur mon &lt;em&gt;premier&lt;/em&gt; blog.&lt;/p&gt;
+&lt;p&gt;Je partage ici des &lt;strong&gt;articles&lt;/strong&gt; et des ressources.&lt;/p&gt;</code></pre>
+
+      <div class="demo card">
+        <h1>Mon Blog</h1>
+        <p>Bienvenue sur mon <em>premier</em> blog.</p>
+        <p>Je partage ici des <strong>articles</strong> et des ressources.</p>
+      </div>
+    </section>
+
+    <section class="liens">
+      <h2>Créer des liens</h2>
+      <p>
+        La balise <code>&lt;a&gt;</code> (<em>anchor</em>) permet de créer un lien cliquable.
+      </p>
+      <pre><code>&lt;a href=\"https://www.mozilla.org\" target=\"_blank\"&gt;
+  Visiter Mozilla
+&lt;/a&gt;</code></pre>
+
+      <div class="demo card">
+        <a href="https://www.mozilla.org" target="_blank">Visiter Mozilla</a>
+      </div>
+
+      <p class="tips">
+        <strong>Astuces :</strong>  
+        <code>target=\"_blank\"</code> ouvre le lien dans un nouvel onglet.  
+        Utilisez <code>title=\"...\"</code> pour ajouter une infobulle descriptive.
+      </p>
+    </section>
+
+    <section class="challenge">
+      <h2>Challenge 2 – Page de liens personnels</h2>
+      <p>
+        Crée une page HTML listant tes trois sites préférés.  
+        Chaque lien doit s’ouvrir dans un nouvel onglet et contenir une courte description.
+      </p>
+
+      <button class="button ghost" data-corrige="corrige-html2" aria-controls="corrige-html2" aria-expanded="false">Voir le corrigé</button>
+      <div id="corrige-html2" class="corrige" aria-hidden="true">
+        <p><strong>Corrigé proposé :</strong></p>
+        <pre><code>&lt;!doctype html&gt;
+&lt;html lang=\"fr\"&gt;
+  &lt;head&gt;
+    &lt;meta charset=\"utf-8\"&gt;
+    &lt;title&gt;Mes sites préférés&lt;/title&gt;
+  &lt;/head&gt;
+  &lt;body&gt;
+    &lt;h1&gt;Mes sites favoris&lt;/h1&gt;
+    &lt;ul&gt;
+      &lt;li&gt;&lt;a href=\"https://developer.mozilla.org\" target=\"_blank\"&gt;MDN Web Docs&lt;/a&gt; – Documentation complète du web.&lt;/li&gt;
+      &lt;li&gt;&lt;a href=\"https://www.w3.org\" target=\"_blank\"&gt;W3C&lt;/a&gt; – Standardisation du web.&lt;/li&gt;
+      &lt;li&gt;&lt;a href=\"https://css-tricks.com\" target=\"_blank\"&gt;CSS-Tricks&lt;/a&gt; – Tutoriels et astuces CSS.&lt;/li&gt;
+    &lt;/ul&gt;
+  &lt;/body&gt;
+&lt;/html&gt;
+</code></pre>
+        <p class="tips"><strong>Astuces :</strong> tu peux relier cette page à la précédente avec un lien de retour pour naviguer facilement.</p>
+      </div>
+    </section>
+
+    <nav class="next-step">
+      <p><a href="html-3.html" class="button">Cours suivant → Images et médias</a></p>
+    </nav>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Formation Web – Module HTML 2</p>
+  </footer>
+</body>
+</html>

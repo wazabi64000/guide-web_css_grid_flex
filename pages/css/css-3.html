@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>CSS 3 – Box Model et espacements</title>
+  <link rel="stylesheet" href="../../css/style.css">
+  <script src="../../js/main.js" defer></script>
+</head>
+
+<body>
+  <header>
+    <h1>CSS – Cours 3 : Box Model et espacements</h1>
+    <p>Comprendre la structure invisible des éléments HTML.</p>
+  </header>
+<nav class="navbar">
+  <a href="../../index.html">Accueil</a>
+  <a href="../html/html-1.html">HTML 1</a>
+  <a href="../html/html-2.html">HTML 2</a>
+  <a href="../html/html-3.html">HTML 3</a>
+  <a href="../html/html-4.html">HTML 4</a>
+  <a href="../html/html-5.html">HTML 5</a>
+  <a href="../html/html-6.html">HTML 6</a>
+  <a href="../css/css-1.html">CSS 1</a>
+  <a href="../css/css-2.html">CSS 2</a>
+  <a href="../css/css-3.html">CSS 3</a>
+  <a href="../css/css-4.html">CSS 4</a>
+  <a href="../css/css-5.html">CSS 5</a>
+  <a href="../css/css-6.html">CSS 6</a>
+  <a href="../exercices/projet-blog.html">Exercices Blog</a>
+</nav>
+
+  <main>
+    <section class="intro">
+      <h2>Introduction</h2>
+      <p>
+        Tout élément HTML est une boîte composée de quatre zones : 
+        <strong>content</strong>, <strong>padding</strong>, <strong>border</strong> et <strong>margin</strong>.
+      </p>
+    </section>
+
+    <section class="schema">
+      <h2>Représentation du Box Model</h2>
+      <pre><code>div {
+  width: 200px;
+  padding: 20px;
+  border: 2px solid #333;
+  margin: 10px;
+}</code></pre>
+
+      <div class="demo card" style="width:200px;padding:20px;border:2px solid #333;margin:10px;background:#eee;">
+        Élément avec marges, bordures et padding visibles.
+      </div>
+    </section>
+
+    <section class="challenge">
+      <h2>Challenge 3 – Boîtes alignées</h2>
+      <p>Crée trois boîtes côte à côte avec une marge entre elles et une bordure colorée.</p>
+
+      <button class="button ghost" data-corrige="corrige-css3">Voir le corrigé</button>
+      <div id="corrige-css3" class="corrige" aria-hidden="true">
+        <pre><code>.box {
+  display: inline-block;
+  width: 100px;
+  height: 100px;
+  margin: 10px;
+  border: 3px solid #0077cc;
+  background: #cce5ff;
+}</code></pre>
+
+        <p class="tips"><strong>Astuces :</strong> <code>display:inline-block</code> aligne les éléments horizontalement tout en respectant leurs marges.</p>
+      </div>
+    </section>
+
+    <nav class="next-step">
+      <p><a href="css-4.html" class="button">Cours suivant → Positionnement et affichage</a></p>
+    </nav>
+  </main>
+</body>
+</html>

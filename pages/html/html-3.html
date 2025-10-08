@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>HTML 3 – Images et médias</title>
+  <link rel="stylesheet" href="../../css/style.css">
+  <script src="../../js/main.js" defer></script>
+</head>
+
+<body>
+  <header>
+    <h1>HTML – Cours 3 : Images et médias</h1>
+    <p>Insérer des images, sons et vidéos dans une page web.</p>
+  </header>
+<nav class="navbar">
+  <a href="../../index.html">Accueil</a>
+  <a href="../html/html-1.html">HTML 1</a>
+  <a href="../html/html-2.html">HTML 2</a>
+  <a href="../html/html-3.html">HTML 3</a>
+  <a href="../html/html-4.html">HTML 4</a>
+  <a href="../html/html-5.html">HTML 5</a>
+  <a href="../html/html-6.html">HTML 6</a>
+  <a href="../css/css-1.html">CSS 1</a>
+  <a href="../css/css-2.html">CSS 2</a>
+  <a href="../css/css-3.html">CSS 3</a>
+  <a href="../css/css-4.html">CSS 4</a>
+  <a href="../css/css-5.html">CSS 5</a>
+  <a href="../css/css-6.html">CSS 6</a>
+  <a href="../exercices/projet-blog.html">Exercices Blog</a>
+</nav>
+
+  <main>
+    <section class="intro">
+      <h2>Introduction</h2>
+      <p>
+        Le HTML permet d’intégrer des contenus visuels et audio pour enrichir vos pages :
+        images, fichiers audio et vidéos.  
+        Chaque média est inséré avec une balise spécifique.
+      </p>
+    </section>
+
+    <section class="exemple">
+      <h2>Exemple – Image et texte</h2>
+      <pre><code>&lt;img src=\"../../assets/chat.jpg\" alt=\"Un chat curieux\" width=\"300\"&gt;
+&lt;p&gt;Voici une image d’un chat. Le texte alternatif décrit l’image.&lt;/p&gt;</code></pre>
+
+      <div class="demo card">
+        <img src="../../assets/chat.jpg" alt="Un chat curieux" width="200">
+        <p>Voici une image d’un chat. Le texte alternatif décrit l’image.</p>
+      </div>
+
+      <h3>Balises médias</h3>
+      <ul>
+        <li><code>&lt;img&gt;</code> : image statique.</li>
+        <li><code>&lt;audio&gt;</code> : lecture de sons.</li>
+        <li><code>&lt;video&gt;</code> : intégration de vidéos.</li>
+      </ul>
+
+      <pre><code>&lt;audio controls&gt;
+  &lt;source src=\"musique.mp3\" type=\"audio/mpeg\"&gt;
+&lt;/audio&gt;
+
+&lt;video controls width=\"320\"&gt;
+  &lt;source src=\"demo.mp4\" type=\"video/mp4\"&gt;
+&lt;/video&gt;
+</code></pre>
+    </section>
+
+    <section class="challenge">
+      <h2>Challenge 3 – Galerie multimédia</h2>
+      <p>Crée une page contenant :</p>
+      <ul>
+        <li>Une image avec son texte alternatif.</li>
+        <li>Un lecteur audio ou vidéo avec contrôles.</li>
+      </ul>
+
+      <button class="button ghost" data-corrige="corrige-html3">Voir le corrigé</button>
+      <div id="corrige-html3" class="corrige" aria-hidden="true">
+        <pre><code>&lt;!doctype html&gt;
+&lt;html lang=\"fr\"&gt;
+&lt;head&gt;&lt;meta charset=\"utf-8\"&gt;&lt;title&gt;Galerie multimédia&lt;/title&gt;&lt;/head&gt;
+&lt;body&gt;
+  &lt;h1&gt;Galerie multimédia&lt;/h1&gt;
+  &lt;img src=\"chat.jpg\" alt=\"Chat jouant\" width=\"250\"&gt;
+  &lt;audio controls&gt;&lt;source src=\"musique.mp3\" type=\"audio/mpeg\"&gt;&lt;/audio&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+</code></pre>
+      </div>
+    </section>
+
+    <nav class="next-step">
+      <p><a href="html-4.html" class="button">Cours suivant → Listes et tableaux</a></p>
+    </nav>
+  </main>
+</body>
+</html>

@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>CSS 1 – Introduction et sélecteurs</title>
+  <link rel="stylesheet" href="../../css/style.css">
+  <script src="../../js/main.js" defer></script>
+</head>
+
+<body>
+  <header>
+    <h1>CSS – Cours 1 : Introduction et sélecteurs</h1>
+    <p>Découvrir le rôle du CSS et la logique des sélecteurs.</p>
+  </header>
+<nav class="navbar">
+  <a href="../../index.html">Accueil</a>
+  <a href="../html/html-1.html">HTML 1</a>
+  <a href="../html/html-2.html">HTML 2</a>
+  <a href="../html/html-3.html">HTML 3</a>
+  <a href="../html/html-4.html">HTML 4</a>
+  <a href="../html/html-5.html">HTML 5</a>
+  <a href="../html/html-6.html">HTML 6</a>
+  <a href="../css/css-1.html">CSS 1</a>
+  <a href="../css/css-2.html">CSS 2</a>
+  <a href="../css/css-3.html">CSS 3</a>
+  <a href="../css/css-4.html">CSS 4</a>
+  <a href="../css/css-5.html">CSS 5</a>
+  <a href="../css/css-6.html">CSS 6</a>
+  <a href="../exercices/projet-blog.html">Exercices Blog</a>
+</nav>
+
+  <main>
+    <section class="intro">
+      <h2>Introduction</h2>
+      <p>
+        Le CSS (<em>Cascading Style Sheets</em>) définit l’apparence visuelle du HTML : couleurs, polices, marges, disposition.  
+        Les règles CSS ciblent des éléments à l’aide de <strong>sélecteurs</strong>.
+      </p>
+    </section>
+
+    <section class="exemple">
+      <h2>Exemple simple</h2>
+      <pre><code>p {
+  color: blue;
+  font-size: 18px;
+}</code></pre>
+
+      <div class="demo card">
+        <p style="color: blue; font-size: 18px;">Ce texte est stylisé grâce à une règle CSS.</p>
+      </div>
+    </section>
+
+    <section class="theorie">
+      <h2>Types de sélecteurs</h2>
+      <ul>
+        <li><strong>Type :</strong> <code>p</code>, <code>h1</code></li>
+        <li><strong>Classe :</strong> <code>.important</code></li>
+        <li><strong>ID :</strong> <code>#header</code></li>
+        <li><strong>Hiérarchique :</strong> <code>article p</code></li>
+      </ul>
+    </section>
+
+    <section class="challenge">
+      <h2>Challenge 1 – Mise en forme de texte</h2>
+      <p>Crée une page HTML avec trois paragraphes, puis :</p>
+      <ul>
+        <li>Le premier en bleu,</li>
+        <li>Le deuxième en vert,</li>
+        <li>Le troisième en rouge avec texte en gras.</li>
+      </ul>
+
+      <button class="button ghost" data-corrige="corrige-css1">Voir le corrigé</button>
+      <div id="corrige-css1" class="corrige" aria-hidden="true">
+        <pre><code>p:nth-of-type(1) { color: blue; }
+p:nth-of-type(2) { color: green; }
+p:nth-of-type(3) { color: red; font-weight: bold; }</code></pre>
+      </div>
+    </section>
+
+    <nav class="next-step">
+      <p><a href="css-2.html" class="button">Cours suivant → Couleurs et typographie</a></p>
+    </nav>
+  </main>
+</body>
+</html>

@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>CSS 4 – Positionnement et affichage</title>
+  <link rel="stylesheet" href="../../css/style.css">
+  <script src="../../js/main.js" defer></script>
+</head>
+
+<body>
+  <header>
+    <h1>CSS – Cours 4 : Positionnement et affichage</h1>
+    <p>Contrôler la disposition des éléments sur la page.</p>
+  </header>
+<nav class="navbar">
+  <a href="../../index.html">Accueil</a>
+  <a href="../html/html-1.html">HTML 1</a>
+  <a href="../html/html-2.html">HTML 2</a>
+  <a href="../html/html-3.html">HTML 3</a>
+  <a href="../html/html-4.html">HTML 4</a>
+  <a href="../html/html-5.html">HTML 5</a>
+  <a href="../html/html-6.html">HTML 6</a>
+  <a href="../css/css-1.html">CSS 1</a>
+  <a href="../css/css-2.html">CSS 2</a>
+  <a href="../css/css-3.html">CSS 3</a>
+  <a href="../css/css-4.html">CSS 4</a>
+  <a href="../css/css-5.html">CSS 5</a>
+  <a href="../css/css-6.html">CSS 6</a>
+  <a href="../exercices/projet-blog.html">Exercices Blog</a>
+</nav>
+
+  <main>
+    <section class="intro">
+      <h2>Introduction</h2>
+      <p>
+        Le positionnement permet de placer les éléments précisément à l’écran.  
+        Les propriétés principales sont <code>display</code>, <code>position</code>, <code>top</code>, <code>left</code>, <code>right</code> et <code>bottom</code>.
+      </p>
+    </section>
+
+    <section class="exemple">
+      <h2>Modes d’affichage</h2>
+      <ul>
+        <li><code>display: block;</code> — occupe toute la largeur.</li>
+        <li><code>display: inline;</code> — s’insère dans le flux du texte.</li>
+        <li><code>display: inline-block;</code> — combine les deux comportements.</li>
+      </ul>
+
+      <pre><code>.carre {
+  display: inline-block;
+  width: 80px;
+  height: 80px;
+  margin: 5px;
+  background-color: orange;
+}</code></pre>
+
+      <div class="demo card">
+        <div class="carre" style="display:inline-block;width:80px;height:80px;margin:5px;background:orange;"></div>
+        <div class="carre" style="display:inline-block;width:80px;height:80px;margin:5px;background:orange;"></div>
+        <div class="carre" style="display:inline-block;width:80px;height:80px;margin:5px;background:orange;"></div>
+      </div>
+    </section>
+
+    <section class="positions">
+      <h2>Positionnement absolu et relatif</h2>
+      <pre><code>.container { position: relative; }
+.element {
+  position: absolute;
+  top: 20px;
+  left: 30px;
+}</code></pre>
+
+      <div class="demo card" style="position:relative;height:100px;background:#eef;">
+        <div style="position:absolute;top:20px;left:30px;background:#66c;padding:5px;color:white;">Élément positionné</div>
+      </div>
+    </section>
+
+    <section class="challenge">
+      <h2>Challenge 4 – Badge positionné</h2>
+      <p>Ajoute un badge rouge “Nouveau” sur une carte en utilisant <code>position:absolute</code>.</p>
+
+      <button class="button ghost" data-corrige="corrige-css4">Voir le corrigé</button>
+      <div id="corrige-css4" class="corrige" aria-hidden="true">
+        <pre><code>.carte {
+  position: relative;
+  width: 200px;
+  height: 120px;
+  border: 1px solid #ccc;
+}
+.badge {
+  position: absolute;
+  top: 5px;
+  right: 5px;
+  background: red;
+  color: white;
+  padding: 3px 8px;
+  font-size: 12px;
+  border-radius: 4px;
+}</code></pre>
+      </div>
+    </section>
+
+    <nav class="next-step">
+      <p><a href="css-5.html" class="button">Cours suivant → Flexbox et responsive design</a></p>
+    </nav>
+  </main>
+</body>
+</html>

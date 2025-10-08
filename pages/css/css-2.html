@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>CSS 2 – Couleurs et typographie</title>
+  <link rel="stylesheet" href="../../css/style.css">
+  <script src="../../js/main.js" defer></script>
+</head>
+
+<body>
+  <header>
+    <h1>CSS – Cours 2 : Couleurs et typographie</h1>
+    <p>Appliquer une identité visuelle avec les propriétés de style de texte.</p>
+  </header>
+<nav class="navbar">
+  <a href="../../index.html">Accueil</a>
+  <a href="../html/html-1.html">HTML 1</a>
+  <a href="../html/html-2.html">HTML 2</a>
+  <a href="../html/html-3.html">HTML 3</a>
+  <a href="../html/html-4.html">HTML 4</a>
+  <a href="../html/html-5.html">HTML 5</a>
+  <a href="../html/html-6.html">HTML 6</a>
+  <a href="../css/css-1.html">CSS 1</a>
+  <a href="../css/css-2.html">CSS 2</a>
+  <a href="../css/css-3.html">CSS 3</a>
+  <a href="../css/css-4.html">CSS 4</a>
+  <a href="../css/css-5.html">CSS 5</a>
+  <a href="../css/css-6.html">CSS 6</a>
+  <a href="../exercices/projet-blog.html">Exercices Blog</a>
+</nav>
+
+  <main>
+    <section class="intro">
+      <h2>Introduction</h2>
+      <p>
+        Les propriétés <code>color</code>, <code>background-color</code>, et <code>font-family</code>
+        permettent de définir le style général du texte et des éléments de la page.
+      </p>
+    </section>
+
+    <section class="exemple">
+      <h2>Exemple pratique</h2>
+      <pre><code>body {
+  font-family: "Arial", sans-serif;
+  color: #333;
+  background-color: #f4f4f4;
+}
+h1 {
+  color: #0066cc;
+}
+p {
+  font-size: 16px;
+  line-height: 1.5;
+}</code></pre>
+
+      <div class="demo card" style="font-family:Arial;background-color:#f4f4f4;color:#333;padding:10px;">
+        <h1 style="color:#0066cc;">Titre stylisé</h1>
+        <p>Texte avec police sans-serif, couleur douce et espacement agréable à lire.</p>
+      </div>
+    </section>
+
+    <section class="challenge">
+      <h2>Challenge 2 – Page stylée</h2>
+      <p>Crée une page avec :</p>
+      <ul>
+        <li>Un fond de couleur douce,</li>
+        <li>Une police lisible,</li>
+        <li>Un titre d’une autre couleur,</li>
+        <li>Des paragraphes espacés.</li>
+      </ul>
+
+      <button class="button ghost" data-corrige="corrige-css2">Voir le corrigé</button>
+      <div id="corrige-css2" class="corrige" aria-hidden="true">
+        <pre><code>body { font-family: "Verdana"; background: #eef; color: #222; }
+h1 { color: #0055aa; }
+p { margin-bottom: 12px; line-height: 1.6; }</code></pre>
+      </div>
+    </section>
+
+    <nav class="next-step">
+      <p><a href="css-3.html" class="button">Cours suivant → Box Model et espacements</a></p>
+    </nav>
+  </main>
+</body>
+</html>

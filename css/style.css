@@ -1,0 +1,125 @@
+/* === Reset et base === */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: "Arial", sans-serif;
+  line-height: 1.5;
+  background: #f9f9f9;
+  color: #222;
+  padding: 10px 20px;
+}
+
+/* === Header & Footer === */
+header, footer {
+  text-align: center;
+  padding: 20px 0;
+  background: #0066cc;
+  color: white;
+}
+footer {
+  font-size: 0.9em;
+}
+
+/* === Main content === */
+main {
+  max-width: 900px;
+  margin: 20px auto;
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+h1, h2, h3 {
+  margin-bottom: 10px;
+}
+h2 { margin-top: 20px; }
+p, ul, ol, pre {
+  margin-bottom: 15px;
+}
+
+/* === Links & Buttons === */
+a {
+  color: #0066cc;
+  text-decoration: none;
+}
+a:hover { text-decoration: underline; }
+
+.button {
+  display: inline-block;
+  padding: 8px 15px;
+  background: #0066cc;
+  color: white;
+  border-radius: 5px;
+  margin: 5px 0;
+  text-decoration: none;
+  transition: background 0.3s;
+}
+.button:hover { background: #004999; }
+
+.button.ghost {
+  background: none;
+  border: 1px solid #0066cc;
+  color: #0066cc;
+}
+.button.ghost:hover { background: #0066cc; color: white; }
+
+/* === Sections === */
+section { margin-bottom: 25px; }
+
+/* === Demo card === */
+.demo.card {
+  background: #eef;
+  padding: 15px;
+  border-radius: 8px;
+  margin: 10px 0;
+  overflow-x: auto;
+}
+
+/* === Corrigé caché === */
+.corrige {
+  display: none;
+  background: #f1f1f1;
+  padding: 15px;
+  border-left: 4px solid #0066cc;
+  margin-top: 10px;
+  border-radius: 5px;
+}
+.corrige pre { background: none; padding: 0; }
+
+/* === Tips === */
+.tips {
+  font-size: 0.9em;
+  color: #555;
+  margin-top: 5px;
+}
+
+/* === Navigation suivante === */
+.next-step {
+  text-align: right;
+  margin-top: 30px;
+}
+/* === Navbar globale === */
+.navbar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  background: #004999;
+  padding: 10px;
+  border-radius: 5px;
+  margin-bottom: 20px;
+}
+.navbar a {
+  color: white;
+  text-decoration: none;
+  padding: 8px 12px;
+  margin: 2px;
+  border-radius: 4px;
+  transition: background 0.3s;
+}
+.navbar a:hover {
+  background: #0066cc;
+}

@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>CSS 6 – Grid, animations et mini-projet</title>
+  <link rel="stylesheet" href="../../css/style.css">
+  <script src="../../js/main.js" defer></script>
+</head>
+
+<body>
+  <header>
+    <h1>CSS – Cours 6 : Grid, animations et mini-projet final</h1>
+    <p>Assembler les acquis pour une mise en page moderne et animée.</p>
+  </header>
+<nav class="navbar">
+  <a href="../../index.html">Accueil</a>
+  <a href="../html/html-1.html">HTML 1</a>
+  <a href="../html/html-2.html">HTML 2</a>
+  <a href="../html/html-3.html">HTML 3</a>
+  <a href="../html/html-4.html">HTML 4</a>
+  <a href="../html/html-5.html">HTML 5</a>
+  <a href="../html/html-6.html">HTML 6</a>
+  <a href="../css/css-1.html">CSS 1</a>
+  <a href="../css/css-2.html">CSS 2</a>
+  <a href="../css/css-3.html">CSS 3</a>
+  <a href="../css/css-4.html">CSS 4</a>
+  <a href="../css/css-5.html">CSS 5</a>
+  <a href="../css/css-6.html">CSS 6</a>
+  <a href="../exercices/projet-blog.html">Exercices Blog</a>
+</nav>
+
+  <main>
+    <section class="intro">
+      <h2>Introduction</h2>
+      <p>
+        CSS Grid offre un contrôle total sur la disposition bidimensionnelle des éléments.  
+        Combiné avec les animations CSS, il permet des interfaces fluides et dynamiques.
+      </p>
+    </section>
+
+    <section class="grid">
+      <h2>Exemple – Disposition Grid</h2>
+      <pre><code>.grille {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}</code></pre>
+
+      <div class="demo card grille" style="display:grid;grid-template-columns:repeat(3,1fr);gap:10px;">
+        <div style="background:#8cf;height:60px;"></div>
+        <div style="background:#c8f;height:60px;"></div>
+        <div style="background:#fc8;height:60px;"></div>
+      </div>
+    </section>
+
+    <section class="anim">
+      <h2>Animations simples</h2>
+      <pre><code>@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.1); }
+  100% { transform: scale(1); }
+}
+
+.box {
+  animation: pulse 2s infinite;
+}</code></pre>
+
+      <div class="demo card">
+        <div style="width:60px;height:60px;background:#69f;animation:pulse 2s infinite;"></div>
+      </div>
+    </section>
+
+    <section class="challenge">
+      <h2>Mini-projet final – Page portfolio</h2>
+      <p>Réalise une mini page de portfolio avec :</p>
+      <ul>
+        <li>Un en-tête, une grille de 6 projets, un pied de page.</li>
+        <li>Une animation légère au survol des projets.</li>
+      </ul>
+
+      <button class="button ghost" data-corrige="corrige-css6">Voir le corrigé</button>
+      <div id="corrige-css6" class="corrige" aria-hidden="true">
+        <pre><code>.portfolio {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(200px,1fr));
+  gap: 20px;
+}
+.projet {
+  background: #eef;
+  padding: 20px;
+  transition: transform .3s;
+}
+.projet:hover { transform: scale(1.05); }</code></pre>
+      </div>
+    </section>
+
+    <nav class="next-step">
+      <p><a href="../../index.html" class="button">Retour à l’accueil</a></p>
+    </nav>
+  </main>
+</body>
+</html>

@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>HTML 6 – Sémantique et bonnes pratiques</title>
+  <link rel="stylesheet" href="../../css/style.css">
+  <script src="../../js/main.js" defer></script>
+</head>
+
+<body>
+  <header>
+    <h1>HTML – Cours 6 : Sémantique et bonnes pratiques</h1>
+    <p>Utiliser les bonnes balises pour donner du sens au contenu.</p>
+  </header>
+<nav class="navbar">
+  <a href="../../index.html">Accueil</a>
+  <a href="../html/html-1.html">HTML 1</a>
+  <a href="../html/html-2.html">HTML 2</a>
+  <a href="../html/html-3.html">HTML 3</a>
+  <a href="../html/html-4.html">HTML 4</a>
+  <a href="../html/html-5.html">HTML 5</a>
+  <a href="../html/html-6.html">HTML 6</a>
+  <a href="../css/css-1.html">CSS 1</a>
+  <a href="../css/css-2.html">CSS 2</a>
+  <a href="../css/css-3.html">CSS 3</a>
+  <a href="../css/css-4.html">CSS 4</a>
+  <a href="../css/css-5.html">CSS 5</a>
+  <a href="../css/css-6.html">CSS 6</a>
+  <a href="../exercices/projet-blog.html">Exercices Blog</a>
+</nav>
+
+  <main>
+    <section class="intro">
+      <h2>Pourquoi la sémantique ?</h2>
+      <p>
+        La sémantique améliore la compréhension du contenu par les navigateurs et les moteurs de recherche.
+        Les balises doivent refléter le rôle réel de chaque section.
+      </p>
+    </section>
+
+    <section class="structure">
+      <h2>Balises structurelles modernes</h2>
+      <ul>
+        <li><code>&lt;header&gt;</code> – En-tête du site ou section.</li>
+        <li><code>&lt;nav&gt;</code> – Zone de navigation.</li>
+        <li><code>&lt;main&gt;</code> – Contenu principal.</li>
+        <li><code>&lt;article&gt;</code> – Contenu indépendant.</li>
+        <li><code>&lt;section&gt;</code> – Partie thématique d’une page.</li>
+        <li><code>&lt;footer&gt;</code> – Pied de page.</li>
+      </ul>
+
+      <pre><code>&lt;article&gt;
+  &lt;header&gt;&lt;h1&gt;Titre d’article&lt;/h1&gt;&lt;/header&gt;
+  &lt;p&gt;Texte principal.&lt;/p&gt;
+  &lt;footer&gt;Auteur – Date&lt;/footer&gt;
+&lt;/article&gt;
+</code></pre>
+    </section>
+
+    <section class="challenge">
+      <h2>Challenge 6 – Page structurée complète</h2>
+      <p>Construis une page de blog avec une structure sémantique complète.</p>
+
+      <button class="button ghost" data-corrige="corrige-html6">Voir le corrigé</button>
+      <div id="corrige-html6" class="corrige" aria-hidden="true">
+        <pre><code>&lt;header&gt;
+  &lt;h1&gt;Mon Blog&lt;/h1&gt;
+&lt;/header&gt;
+&lt;main&gt;
+  &lt;article&gt;
+    &lt;h2&gt;Premier article&lt;/h2&gt;
+    &lt;p&gt;Contenu structuré et sémantique.&lt;/p&gt;
+  &lt;/article&gt;
+&lt;/main&gt;
+&lt;footer&gt;© 2025 – Auteur&lt;/footer&gt;
+</code></pre>
+      </div>
+    </section>
+
+    <nav class="next-step">
+      <p><a href="../css/css-1.html" class="button">Commencer le parcours CSS →</a></p>
+    </nav>
+  </main>
+</body>
+</html>

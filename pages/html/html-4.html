@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>HTML 4 – Listes et tableaux</title>
+  <link rel="stylesheet" href="../../css/style.css">
+  <script src="../../js/main.js" defer></script>
+</head>
+
+<body>
+  <header>
+    <h1>HTML – Cours 4 : Listes et tableaux</h1>
+    <p>Présenter des données de manière structurée.</p>
+  </header>
+<nav class="navbar">
+  <a href="../../index.html">Accueil</a>
+  <a href="../html/html-1.html">HTML 1</a>
+  <a href="../html/html-2.html">HTML 2</a>
+  <a href="../html/html-3.html">HTML 3</a>
+  <a href="../html/html-4.html">HTML 4</a>
+  <a href="../html/html-5.html">HTML 5</a>
+  <a href="../html/html-6.html">HTML 6</a>
+  <a href="../css/css-1.html">CSS 1</a>
+  <a href="../css/css-2.html">CSS 2</a>
+  <a href="../css/css-3.html">CSS 3</a>
+  <a href="../css/css-4.html">CSS 4</a>
+  <a href="../css/css-5.html">CSS 5</a>
+  <a href="../css/css-6.html">CSS 6</a>
+  <a href="../exercices/projet-blog.html">Exercices Blog</a>
+</nav>
+
+  <main>
+    <section class="intro">
+      <h2>Introduction</h2>
+      <p>Les listes et tableaux organisent les informations de façon lisible et ordonnée.</p>
+    </section>
+
+    <section class="listes">
+      <h2>Les listes</h2>
+      <pre><code>&lt;ul&gt;
+  &lt;li&gt;HTML&lt;/li&gt;
+  &lt;li&gt;CSS&lt;/li&gt;
+  &lt;li&gt;JavaScript&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;ol&gt;
+  &lt;li&gt;Préparer&lt;/li&gt;
+  &lt;li&gt;Coder&lt;/li&gt;
+  &lt;li&gt;Tester&lt;/li&gt;
+&lt;/ol&gt;
+</code></pre>
+
+      <div class="demo card">
+        <ul>
+          <li>HTML</li><li>CSS</li><li>JavaScript</li>
+        </ul>
+        <ol>
+          <li>Préparer</li><li>Coder</li><li>Tester</li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="tableaux">
+      <h2>Les tableaux</h2>
+      <pre><code>&lt;table border=\"1\"&gt;
+  &lt;tr&gt;&lt;th&gt;Nom&lt;/th&gt;&lt;th&gt;Rôle&lt;/th&gt;&lt;/tr&gt;
+  &lt;tr&gt;&lt;td&gt;Alice&lt;/td&gt;&lt;td&gt;Designer&lt;/td&gt;&lt;/tr&gt;
+&lt;/table&gt;
+</code></pre>
+
+      <div class="demo card">
+        <table border="1">
+          <tr><th>Nom</th><th>Rôle</th></tr>
+          <tr><td>Alice</td><td>Designer</td></tr>
+        </table>
+      </div>
+    </section>
+
+    <section class="challenge">
+      <h2>Challenge 4 – Tableau de compétences</h2>
+      <p>Crée une page avec une liste de compétences et un tableau résumant ton niveau (Débutant / Avancé / Expert).</p>
+
+      <button class="button ghost" data-corrige="corrige-html4">Voir le corrigé</button>
+      <div id="corrige-html4" class="corrige" aria-hidden="true">
+        <pre><code>&lt;ul&gt;
+  &lt;li&gt;HTML&lt;/li&gt;
+  &lt;li&gt;CSS&lt;/li&gt;
+  &lt;li&gt;Git&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;table border=\"1\"&gt;
+  &lt;tr&gt;&lt;th&gt;Compétence&lt;/th&gt;&lt;th&gt;Niveau&lt;/th&gt;&lt;/tr&gt;
+  &lt;tr&gt;&lt;td&gt;HTML&lt;/td&gt;&lt;td&gt;Avancé&lt;/td&gt;&lt;/tr&gt;
+&lt;/table&gt;
+</code></pre>
+      </div>
+    </section>
+
+    <nav class="next-step">
+      <p><a href="html-5.html" class="button">Cours suivant → Formulaires et attributs</a></p>
+    </nav>
+  </main>
+</body>
+</html>
